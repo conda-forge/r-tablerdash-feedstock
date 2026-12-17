@@ -3,7 +3,7 @@
 
 package:
   name: r-tablerdash
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7f3167ab36858e5c392f86dfed780175730b01520ba89993eca630dea76b5132
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
